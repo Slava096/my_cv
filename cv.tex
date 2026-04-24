@@ -135,80 +135,80 @@
 %	TITLE
 %----------------------------------------------------------------------------------------
 
-% \begin{tabularx}{\linewidth}{ @{}X X@{} }
-% \huge{Your Name}\vspace{2pt} & \hfill \emoji{incoming-envelope} email@email.com \\
-% \raisebox{-0.05\height}\faGithub\ username \ | \
-% \raisebox{-0.00\height}\faLinkedin\ username \ | \ \raisebox{-0.05\height}\faGlobe \ mysite.com  & \hfill \emoji{calling} number
-% \end{tabularx}
-
 \begin{tabularx}{\linewidth}{@{} C @{}}
-\Huge{Your Name} \\[7.5pt]
-\href{https://github.com/username}{\raisebox{-0.05\height}\faGithub\ username} \ $|$ \ 
-\href{https://linkedin.com/in/username}{\raisebox{-0.05\height}\faLinkedin\ username} \ $|$ \ 
-\href{https://mysite.com}{\raisebox{-0.05\height}\faGlobe \ mysite.com} \ $|$ \ 
-\href{mailto:email@mysite.com}{\raisebox{-0.05\height}\faEnvelope \ email@mysite.com} \ $|$ \ 
-\href{tel:+000000000000}{\raisebox{-0.05\height}\faMobile \ +00.00.000.000} \\
+\Huge{Vyacheslav Vorozheikin} \\[7.5pt]
+\textit{Backend Developer / ML Engineer} \\[4pt]
+\href{https://github.com/Slava096}{\raisebox{-0.05\height}\faGithub\ vorozheikin} \ $|$ \ 
 \end{tabularx}
 
 %----------------------------------------------------------------------------------------
-% EXPERIENCE SECTIONS
+%	SUMMARY
 %----------------------------------------------------------------------------------------
-
-%Interests/ Keywords/ Summary
 \section{Summary}
-This CV can also be automatically compiled and published using GitHub Actions. For details, \href{https://github.com/jitinnair1/autoCV}{click here}.
+Over 5 years in IT with deep expertise in Backend Engineering and Machine Learning.
+For the past 4 years, advancing both areas in parallel, delivering full-cycle solutions ---
+from system architecture and API design to model training and deployment on edge devices.
+Specializes in building scalable systems where ML is the core of the product
+(Computer Vision, NLP, Big Data). Writes clean Python code and optimizes heavy neural
+networks to run efficiently even on limited hardware.
 
-%Experience
+%----------------------------------------------------------------------------------------
+%	ACHIEVEMENTS
+%----------------------------------------------------------------------------------------
+\section{Achievements}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\textbf{1st Place} & HackNU 2026 \\
+\textbf{2nd Place} & HackNU 2025 \\
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE
+%----------------------------------------------------------------------------------------
 \section{Work Experience}
 
-\begin{jobshort}{Designation}{Jan 2021 - present}
-long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width
+\begin{jobshort}{Senior ML Engineer \textnormal{---} MolverAI}{}
+Details under NDA.
 \end{jobshort}
 
-
-\begin{joblong}{Designation}{Mar 2019 - Jan 2021}
-\item long long line of blah blah that will wrap when the table fills the column width
-\item again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah. again, long long line of blah blah that will wrap when the table fills the column width but this time even more long long line of blah blah
+\begin{joblong}{Backend / ML Engineer \textnormal{---} Metachat}{}
+\item Designed and implemented a high-performance backend using FastAPI, ensuring stable operation under load
+\item Integrated MongoDB and Redis for efficient data access and caching of heavy computations
+\item Built end-to-end pipelines for processing text and multimodal data
+\item Trained and adapted small LLMs for domain-specific document analysis, achieving high quality with lower resource usage
+\item Optimized models for efficient performance in both cloud and on-premise environments
 \end{joblong}
-  
-%Projects
-\section{Projects}
 
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Some Project} & \hfill \href{https://some-link.com}{Link to Demo} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width long long line of blah blah that will wrap when the table fills the column width}  \\
-\end{tabularx}
+\begin{jobshort}{CTO \textnormal{---} EmoSDK}{}
+Details under NDA.
+\end{jobshort}
+
+\begin{joblong}{Backend Developer / ML Engineer \textnormal{---} Freelance}{}
+\item Developed and optimized lightweight ML models for Edge AI with real-time inference
+\item Built computer vision systems for video and image analysis using OpenCV and PyTorch
+\item Designed high-performance REST and gRPC services with low latency
+\item Improved system performance via database query optimization and Redis caching
+\item Refactored legacy systems to enhance stability and architecture
+\end{joblong}
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION
 %----------------------------------------------------------------------------------------
 \section{Education}
-\begin{tabularx}{\linewidth}{@{}l X@{}}	
-2030 - present & PhD (Subject) at \textbf{University} \hfill \normalsize (GPA: 4.0/4.0) \\
-
-2023 - 2027 & Bachelor's Degree at \textbf{College} \hfill (GPA: 4.0/4.0) \\ 
-
-2022 & Class 12th Some Board \hfill  (Grades) \\
-
-2021 & Class 10th Some Board \hfill  (Grades) \\
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+In progress & Bachelor's Degree at \textbf{Satbayev University} \\
+Completed   & Secondary Specialized Education at \textbf{CATEC College} \\
 \end{tabularx}
 
 %----------------------------------------------------------------------------------------
-%	PUBLICATIONS
+%	TECHNICAL STACK
 %----------------------------------------------------------------------------------------
-\section{Publications}
-\begin{refsection}[citations.bib]
-\nocite{*}
-\printbibliography[heading=none]
-\end{refsection}
-
-%----------------------------------------------------------------------------------------
-%	SKILLS
-%----------------------------------------------------------------------------------------
-\section{Skills}
+\section{Technical Stack}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-Some Skills &  \normalsize{This, That, Some of this and that etc.}\\
-Some More Skills  &  \normalsize{Also some more of this, Some more that, And some of this and that etc.}\\  
+Backend          & \normalsize{Python, FastAPI, Celery, asyncio, REST/gRPC} \\
+Databases        & \normalsize{MongoDB, Redis, PostgreSQL} \\
+ML \& Data Science & \normalsize{PyTorch, Transformers (Hugging Face), OpenCV, spaCy, scikit-learn} \\
+Big Data         & \normalsize{Spark, Dask, Parquet, Airflow} \\
+LLM \& Edge AI   & \normalsize{Fine-tuning small LLMs, quantization, inference optimization for edge devices} \\
 \end{tabularx}
 
 \vfill
